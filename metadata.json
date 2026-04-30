@@ -1,0 +1,6 @@
+{
+  "name": "Neon Serpent",
+  "description": "A retro dark-neon snake game with an integrated music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
